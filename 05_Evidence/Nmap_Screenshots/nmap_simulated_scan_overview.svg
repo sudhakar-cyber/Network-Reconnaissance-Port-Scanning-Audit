@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460">
+  <rect width="900" height="460" fill="#12151C"/>
+  <rect x="20" y="20" width="860" height="420" rx="10" fill="#1B202B" stroke="#00E676" stroke-width="1.5"/>
+  <text x="45" y="55" fill="#00E676" font-family="Consolas, monospace" font-size="18" font-weight="bold">SIMULATED NMAP RECONNAISSANCE TERMINAL — [192.168.56.101]</text>
+  <line x1="40" y1="70" x2="860" y2="70" stroke="#2D3546" stroke-width="1"/>
+  <g font-family="Consolas, monospace" font-size="14" fill="#D4DCE8">
+    <text x="45" y="102" fill="#00E676">$ nmap -sT -sV -O -T3 --open 192.168.56.101</text>
+    <text x="45" y="130" fill="#9AA5B4">Starting Nmap 7.95 ( https://nmap.org ) — [SIMULATED REFERENCE OUTPUT]</text>
+    <text x="45" y="156">Nmap scan report for lab-target.local (192.168.56.101) — Host is up (0.00042s)</text>
+    <text x="45" y="190" fill="#00E676" font-weight="bold">PORT     STATE  SERVICE       VERSION</text>
+    <text x="45" y="216" fill="#FF5252">21/tcp   open   ftp           vsftpd 2.3.4 (CRITICAL — Legacy / Plaintext)</text>
+    <text x="45" y="240" fill="#81C784">22/tcp   open   ssh           OpenSSH 8.2p1 Ubuntu</text>
+    <text x="45" y="264" fill="#FF5252">23/tcp   open   telnet        Linux telnetd (CRITICAL — Plaintext Shell)</text>
+    <text x="45" y="288" fill="#FFD54F">80/tcp   open   http          Apache httpd 2.4.41 (HIGH — Unencrypted)</text>
+    <text x="45" y="312" fill="#FFB74D">139/tcp  open   netbios-ssn   Samba smbd 3.X - 4.X (MEDIUM)</text>
+    <text x="45" y="336" fill="#81C784">443/tcp  open   ssl/http      Apache httpd 2.4.41 (TLS 1.2/1.3)</text>
+    <text x="45" y="360" fill="#FFB74D">445/tcp  open   microsoft-ds  Samba smbd 4.11.6 (MEDIUM)</text>
+    <text x="45" y="384" fill="#FFD54F">3306/tcp open   mysql         MySQL 5.7.33 (HIGH — Exposed DB)</text>
+    <text x="45" y="418" fill="#9AA5B4">OS details: Linux 4.15 - 5.8 (Simulated Ubuntu 20.04 LTS Lab VM)</text>
+  </g>
+</svg>

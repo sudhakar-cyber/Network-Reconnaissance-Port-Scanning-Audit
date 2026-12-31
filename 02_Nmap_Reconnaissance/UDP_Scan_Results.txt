@@ -1,0 +1,19 @@
+# =============================================================================
+# STATUS: [SIMULATED REFERENCE OUTPUT — NOT A LIVE SCAN]
+# TARGET: <TARGET_IP> (Simulated Isolated Lab Host: 192.168.56.101)
+# COMMAND: nmap -sU --top-ports 50 -T3 <TARGET_IP>
+# NOTE: Replace this file with actual Nmap output once executed in your
+#       authorized local VM lab with Administrator/root privileges.
+# =============================================================================
+
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-12-31 20:02 IST
+Nmap scan report for lab-target.local (<TARGET_IP>)
+Host is up (0.00051s latency).
+Not shown: 46 closed udp ports (port-unreach)
+PORT    STATE         SERVICE
+53/udp  open          domain
+69/udp  open|filtered tftp
+123/udp open          ntp
+161/udp open          snmp
+
+Nmap done: 1 IP address (1 host up) scanned in 12.87 seconds

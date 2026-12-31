@@ -1,0 +1,24 @@
+# =============================================================================
+# STATUS: [SIMULATED REFERENCE OUTPUT — NOT A LIVE SCAN]
+# TARGET: <TARGET_IP> (Simulated Isolated Lab Host: 192.168.56.101)
+# COMMAND: nmap -sT -T3 --top-ports 1000 --open <TARGET_IP>
+# NOTE: Replace this file with actual Nmap output once executed in your
+#       authorized local VM lab.
+# =============================================================================
+
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-12-31 20:00 IST
+Nmap scan report for lab-target.local (<TARGET_IP>)
+Host is up (0.00042s latency).
+Not shown: 991 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+21/tcp   open  ftp
+22/tcp   open  ssh
+23/tcp   open  telnet
+53/tcp   open  domain
+80/tcp   open  http
+139/tcp  open  netbios-ssn
+443/tcp  open  https
+445/tcp  open  microsoft-ds
+3306/tcp open  mysql
+
+Nmap done: 1 IP address (1 host up) scanned in 1.24 seconds

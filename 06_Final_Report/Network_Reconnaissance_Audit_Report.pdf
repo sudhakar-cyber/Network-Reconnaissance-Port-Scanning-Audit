@@ -1,0 +1,238 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R ] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 1498 >>
+stream
+0.07 0.08 0.11 rg 0 0 612 792 re f
+0.00 0.90 0.46 rg 0 0 14 792 re f
+0.11 0.13 0.17 rg 40 500 532 190 re f
+0.00 0.90 0.46 rg 40 686 532 4 re f
+BT /F2 12 Tf 0.00 0.90 0.46 rg 1 0 0 1 64 646 Tm (CYBERSECURITY INTERNSHIP PROJECT 03) Tj ET
+BT /F2 26 Tf 0.90 0.92 0.95 rg 1 0 0 1 64 606 Tm (Network Reconnaissance &) Tj ET
+BT /F2 26 Tf 0.90 0.92 0.95 rg 1 0 0 1 64 574 Tm (Port Scanning Audit) Tj ET
+BT /F1 12 Tf 0.60 0.65 0.72 rg 1 0 0 1 64 534 Tm (Authorized Isolated Laboratory Assessment \(Nmap & Wireshark\)) Tj ET
+0.11 0.13 0.17 rg 40 290 532 160 re f
+BT /F2 11 Tf 0.00 0.90 0.46 rg 1 0 0 1 64 418 Tm (REPORT METADATA) Tj ET
+BT /F1 10 Tf 0.90 0.92 0.95 rg 1 0 0 1 64 390 Tm (Target Environment:   Isolated Lab \(127.0.0.1 / 192.168.56.101 Placeholder\)) Tj ET
+BT /F1 10 Tf 1.00 0.84 0.31 rg 1 0 0 1 64 368 Tm (Evidence Status:      SIMULATED REFERENCE DATA \(No Unauthorized Scans\)) Tj ET
+BT /F1 10 Tf 0.90 0.92 0.95 rg 1 0 0 1 64 346 Tm (Primary Tools:        Nmap 7.95, Wireshark / TShark) Tj ET
+BT /F1 10 Tf 0.90 0.92 0.95 rg 1 0 0 1 64 324 Tm (Report Date:          December 31, 2026) Tj ET
+BT /F1 10 Tf 0.90 0.92 0.95 rg 1 0 0 1 64 302 Tm (Classification:       Educational / Internship Portfolio Deliverable) Tj ET
+BT /F1 9 Tf 0.60 0.65 0.72 rg 1 0 0 1 40 70 Tm (NOTICE: This report uses synthetic reference scan results. Always obtain explicit written) Tj ET
+BT /F1 9 Tf 0.60 0.65 0.72 rg 1 0 0 1 40 56 Tm (authorization before scanning any live or external network infrastructure.) Tj ET
+
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3641 >>
+stream
+0.07 0.08 0.11 rg 0 0 612 792 re f
+0.11 0.13 0.17 rg 0 748 612 44 re f
+0.00 0.90 0.46 rg 0 746 612 2 re f
+BT /F2 11 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 765 Tm (EXECUTIVE OVERVIEW & METHODOLOGY) Tj ET
+BT /F1 9 Tf 0.60 0.65 0.72 rg 1 0 0 1 455 765 Tm ([SIMULATED LAB REPORT]) Tj ET
+0.20 0.24 0.30 rg 40 42 532 1 re f
+BT /F1 8 Tf 0.60 0.65 0.72 rg 1 0 0 1 40 26 Tm (Project 03: Network Reconnaissance & Port Scanning Audit) Tj ET
+BT /F2 8 Tf 0.00 0.90 0.46 rg 1 0 0 1 510 26 Tm (Page 2 of 5) Tj ET
+BT /F2 13 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 716 Tm (1. Abstract & Introduction) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 40 694 Tm (This report documents a structured Network Reconnaissance & Port Scanning Audit conducted against an) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 40 679 Tm (isolated simulated laboratory environment. It demonstrates TCP/UDP port discovery, service version) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 40 664 Tm (analysis, OS detection, Wireshark packet analysis, risk rating, and remediation planning.) Tj ET
+BT /F2 13 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 632 Tm (2. Project Objectives) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 52 610 Tm (- Conduct authorized network reconnaissance and TCP/UDP port discovery.) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 52 594 Tm (- Identify running service versions \(-sV\) and operating system fingerprints \(-O\).) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 52 578 Tm (- Analyze network protocols and unencrypted traffic risks in Wireshark.) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 52 562 Tm (- Deliver a structured Findings Register \(Excel\) and Audit Report \(PDF\).) Tj ET
+BT /F2 13 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 530 Tm (3. Scope & Authorization) Tj ET
+0.11 0.13 0.17 rg 40 444 532 76 re f
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 502 Tm (Authorized:  127.0.0.1 \(Localhost\), <TARGET_IP> \(Simulated: 192.168.56.101\), Host-Only Lab VM) Tj ET
+BT /F1 9.5 Tf 1.00 0.32 0.32 rg 1 0 0 1 56 482 Tm (Prohibited:  Public IPs, production systems, DoS/stress tests, credential interception) Tj ET
+BT /F1 9.5 Tf 1.00 0.84 0.31 rg 1 0 0 1 56 462 Tm (Status:      All results labeled [SIMULATED] pending live lab execution with Nmap/Wireshark.) Tj ET
+BT /F2 13 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 412 Tm (4. Tools & Technologies) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 52 390 Tm (- Nmap 7.95: Port scanning, service version detection \(-sV\), OS detection \(-O\).) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 52 374 Tm (- Wireshark / TShark: Packet capture inspection, protocol & display filter analysis.) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 52 358 Tm (- Excel / OpenXML & PDF: Executive findings register and technical report generation.) Tj ET
+BT /F2 13 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 326 Tm (5. Network Reconnaissance Methodology \(6 Phases\)) Tj ET
+0.11 0.13 0.17 rg 40 160 532 152 re f
+BT /F2 9.5 Tf 0.00 0.90 0.46 rg 1 0 0 1 56 290 Tm (Phase 1: Pre-Engagement & Scope Verification \(Written Authorization Check\)) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 268 Tm (Phase 2: Host & Port Discovery \(Nmap TCP -sT/-sS and UDP -sU\)) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 246 Tm (Phase 3: Service Version \(-sV\) & Operating System Detection \(-O\)) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 224 Tm (Phase 4: Packet Capture & Traffic Analysis \(Wireshark Display Filters\)) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 202 Tm (Phase 5: Risk Assessment & Severity Rating \(Critical -> Informational\)) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 180 Tm (Phase 6: Reporting & Prioritized Remediation Roadmap) Tj ET
+
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 3804 >>
+stream
+0.07 0.08 0.11 rg 0 0 612 792 re f
+0.11 0.13 0.17 rg 0 748 612 44 re f
+0.00 0.90 0.46 rg 0 746 612 2 re f
+BT /F2 11 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 765 Tm (NMAP RECONNAISSANCE & PORT ANALYSIS [SIMULATED]) Tj ET
+BT /F1 9 Tf 0.60 0.65 0.72 rg 1 0 0 1 455 765 Tm ([SIMULATED LAB REPORT]) Tj ET
+0.20 0.24 0.30 rg 40 42 532 1 re f
+BT /F1 8 Tf 0.60 0.65 0.72 rg 1 0 0 1 40 26 Tm (Project 03: Network Reconnaissance & Port Scanning Audit) Tj ET
+BT /F2 8 Tf 0.00 0.90 0.46 rg 1 0 0 1 510 26 Tm (Page 3 of 5) Tj ET
+BT /F2 13 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 716 Tm (6. Nmap Scanning Analysis \(Reference Output\)) Tj ET
+BT /F1 9.5 Tf 0.60 0.65 0.72 rg 1 0 0 1 40 694 Tm (Commands used for authorized lab: nmap -sT -sV -O -T3 --open <TARGET_IP> and nmap -sU --top-ports 50.) Tj ET
+BT /F2 12 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 666 Tm (7. TCP & UDP Port Analysis / 8. Service Version Detection) Tj ET
+0.11 0.13 0.17 rg 40 370 532 284 re f
+BT /F2 9 Tf 0.00 0.90 0.46 rg 1 0 0 1 52 634 Tm (PORT        PROTO   STATE          SERVICE          VERSION [SIMULATED]) Tj ET
+0.25 0.30 0.38 rg 46 626 520 1 re f
+BT /F1 9 Tf 1.00 0.32 0.32 rg 1 0 0 1 52 608 Tm (21          TCP     open           ftp              vsftpd 2.3.4 \(CRITICAL\)) Tj ET
+BT /F1 9 Tf 0.90 0.92 0.95 rg 1 0 0 1 52 588 Tm (22          TCP     open           ssh              OpenSSH 8.2p1 Ubuntu) Tj ET
+BT /F1 9 Tf 1.00 0.32 0.32 rg 1 0 0 1 52 568 Tm (23          TCP     open           telnet           Linux telnetd \(CRITICAL\)) Tj ET
+BT /F1 9 Tf 0.90 0.92 0.95 rg 1 0 0 1 52 548 Tm (53          TCP     open           domain           ISC BIND 9.16.1) Tj ET
+BT /F1 9 Tf 0.90 0.92 0.95 rg 1 0 0 1 52 528 Tm (53          UDP     open           domain           ISC BIND 9.16.1) Tj ET
+BT /F1 9 Tf 1.00 0.84 0.31 rg 1 0 0 1 52 508 Tm (69          UDP     open|filtered  tftp             Unknown \(MEDIUM\)) Tj ET
+BT /F1 9 Tf 1.00 0.60 0.00 rg 1 0 0 1 52 488 Tm (80          TCP     open           http             Apache httpd 2.4.41 \(HIGH\)) Tj ET
+BT /F1 9 Tf 0.90 0.92 0.95 rg 1 0 0 1 52 468 Tm (123         UDP     open           ntp              NTP daemon) Tj ET
+BT /F1 9 Tf 1.00 0.84 0.31 rg 1 0 0 1 52 448 Tm (139         TCP     open           netbios-ssn      Samba smbd 3.X - 4.X \(MEDIUM\)) Tj ET
+BT /F1 9 Tf 1.00 0.84 0.31 rg 1 0 0 1 52 428 Tm (161         UDP     open           snmp             SNMPv2c \(MEDIUM\)) Tj ET
+BT /F1 9 Tf 0.00 0.90 0.46 rg 1 0 0 1 52 408 Tm (443         TCP     open           ssl/http         Apache httpd 2.4.41 \(TLS 1.2/1.3\)) Tj ET
+BT /F1 9 Tf 1.00 0.60 0.00 rg 1 0 0 1 52 388 Tm (445 / 3306  TCP     open           smb / mysql      Samba 4.11.6 / MySQL 5.7.33) Tj ET
+BT /F2 12 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 336 Tm (9. Operating System Detection \(-O\)) Tj ET
+0.11 0.13 0.17 rg 40 240 532 84 re f
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 304 Tm (Device Type:   General purpose) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 284 Tm (Running:       Linux 4.X | 5.X  \(CPE: cpe:/o:linux:linux_kernel:4|5\)) Tj ET
+BT /F1 9.5 Tf 0.00 0.90 0.46 rg 1 0 0 1 56 264 Tm (OS Details:    Linux 4.15 - 5.8 \(Simulated Ubuntu 20.04 LTS Lab VM\)) Tj ET
+BT /F2 12 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 200 Tm (10. Wireshark Packet Analysis Highlights) Tj ET
+0.11 0.13 0.17 rg 40 84 532 104 re f
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 168 Tm (- TCP 3-way handshakes \(SYN/SYN-ACK/ACK\) verified on open ports.) Tj ET
+BT /F1 9.5 Tf 1.00 0.32 0.32 rg 1 0 0 1 56 148 Tm (- HTTP \(80/tcp\), FTP \(21/tcp\), Telnet \(23/tcp\) expose payloads in cleartext.) Tj ET
+BT /F1 9.5 Tf 0.00 0.90 0.46 rg 1 0 0 1 56 128 Tm (- HTTPS \(443/tcp\) protects traffic using TLS 1.2/1.3 encryption.) Tj ET
+BT /F1 9.5 Tf 1.00 0.84 0.31 rg 1 0 0 1 56 108 Tm (- Key Filter: tcp.flags.syn == 1 && tcp.flags.ack == 0  \(Port scan detection\)) Tj ET
+
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 3156 >>
+stream
+0.07 0.08 0.11 rg 0 0 612 792 re f
+0.11 0.13 0.17 rg 0 748 612 44 re f
+0.00 0.90 0.46 rg 0 746 612 2 re f
+BT /F2 11 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 765 Tm (NETWORK SECURITY FINDINGS & RISK ASSESSMENT) Tj ET
+BT /F1 9 Tf 0.60 0.65 0.72 rg 1 0 0 1 455 765 Tm ([SIMULATED LAB REPORT]) Tj ET
+0.20 0.24 0.30 rg 40 42 532 1 re f
+BT /F1 8 Tf 0.60 0.65 0.72 rg 1 0 0 1 40 26 Tm (Project 03: Network Reconnaissance & Port Scanning Audit) Tj ET
+BT /F2 8 Tf 0.00 0.90 0.46 rg 1 0 0 1 510 26 Tm (Page 4 of 5) Tj ET
+BT /F2 13 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 716 Tm (11. Network Security Findings Register [SIMULATED]) Tj ET
+0.11 0.13 0.17 rg 40 420 532 284 re f
+BT /F2 8.5 Tf 0.00 0.90 0.46 rg 1 0 0 1 50 684 Tm (ID        TITLE                                     PORT       PROTO   RISK) Tj ET
+0.25 0.30 0.38 rg 46 676 520 1 re f
+BT /F1 8.5 Tf 1.00 0.32 0.32 rg 1 0 0 1 50 656 Tm (NET-001   Legacy Vulnerable FTP \(vsftpd 2.3.4\)      21         TCP     CRITICAL) Tj ET
+BT /F1 8.5 Tf 1.00 0.32 0.32 rg 1 0 0 1 50 634 Tm (NET-002   Unencrypted Telnet Remote Shell           23         TCP     CRITICAL) Tj ET
+BT /F1 8.5 Tf 1.00 0.60 0.00 rg 1 0 0 1 50 612 Tm (NET-003   Unencrypted HTTP Web Service              80         TCP     HIGH) Tj ET
+BT /F1 8.5 Tf 1.00 0.60 0.00 rg 1 0 0 1 50 590 Tm (NET-004   Exposed MySQL Database Port               3306       TCP     HIGH) Tj ET
+BT /F1 8.5 Tf 1.00 0.84 0.31 rg 1 0 0 1 50 568 Tm (NET-005   SMB / NetBIOS Exposure                    139, 445   TCP     MEDIUM) Tj ET
+BT /F1 8.5 Tf 1.00 0.84 0.31 rg 1 0 0 1 50 546 Tm (NET-006   SNMPv2c Cleartext Community               161        UDP     MEDIUM) Tj ET
+BT /F1 8.5 Tf 1.00 0.84 0.31 rg 1 0 0 1 50 524 Tm (NET-007   TFTP Service Reachable                    69         UDP     MEDIUM) Tj ET
+BT /F1 8.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 50 502 Tm (NET-008   Service Banner & OS Disclosure            Multiple   TCP/UDP LOW) Tj ET
+BT /F1 8.5 Tf 0.00 0.90 0.46 rg 1 0 0 1 50 480 Tm (NET-009   OpenSSH Baseline Service                  22         TCP     INFO) Tj ET
+BT /F1 8.5 Tf 0.00 0.90 0.46 rg 1 0 0 1 50 458 Tm (NET-010   HTTPS / TLS Baseline Service              443        TCP     INFO) Tj ET
+BT /F2 13 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 386 Tm (12. Risk Distribution Summary \(Total: 10\)) Tj ET
+0.11 0.13 0.17 rg 40 170 532 200 re f
+BT /F2 10 Tf 1.00 0.32 0.32 rg 1 0 0 1 56 336 Tm (Critical) Tj ET
+1.00 0.32 0.32 rg 150 332 160 16 re f
+BT /F1 10 Tf 0.90 0.92 0.95 rg 1 0 0 1 322 336 Tm (2 \(20%\)) Tj ET
+BT /F2 10 Tf 1.00 0.60 0.00 rg 1 0 0 1 56 298 Tm (High) Tj ET
+1.00 0.60 0.00 rg 150 294 160 16 re f
+BT /F1 10 Tf 0.90 0.92 0.95 rg 1 0 0 1 322 298 Tm (2 \(20%\)) Tj ET
+BT /F2 10 Tf 1.00 0.84 0.31 rg 1 0 0 1 56 260 Tm (Medium) Tj ET
+1.00 0.84 0.31 rg 150 256 240 16 re f
+BT /F1 10 Tf 0.90 0.92 0.95 rg 1 0 0 1 402 260 Tm (3 \(30%\)) Tj ET
+BT /F2 10 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 222 Tm (Low) Tj ET
+0.31 0.76 0.97 rg 150 218 80 16 re f
+BT /F1 10 Tf 0.90 0.92 0.95 rg 1 0 0 1 242 222 Tm (1 \(10%\)) Tj ET
+BT /F2 10 Tf 0.00 0.90 0.46 rg 1 0 0 1 56 184 Tm (Info) Tj ET
+0.00 0.90 0.46 rg 150 180 160 16 re f
+BT /F1 10 Tf 0.90 0.92 0.95 rg 1 0 0 1 322 184 Tm (2 \(20%\)) Tj ET
+
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 3142 >>
+stream
+0.07 0.08 0.11 rg 0 0 612 792 re f
+0.11 0.13 0.17 rg 0 748 612 44 re f
+0.00 0.90 0.46 rg 0 746 612 2 re f
+BT /F2 11 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 765 Tm (SECURITY RECOMMENDATIONS & CONCLUSION) Tj ET
+BT /F1 9 Tf 0.60 0.65 0.72 rg 1 0 0 1 455 765 Tm ([SIMULATED LAB REPORT]) Tj ET
+0.20 0.24 0.30 rg 40 42 532 1 re f
+BT /F1 8 Tf 0.60 0.65 0.72 rg 1 0 0 1 40 26 Tm (Project 03: Network Reconnaissance & Port Scanning Audit) Tj ET
+BT /F2 8 Tf 0.00 0.90 0.46 rg 1 0 0 1 510 26 Tm (Page 5 of 5) Tj ET
+BT /F2 13 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 716 Tm (13. Prioritized Security Recommendations) Tj ET
+0.11 0.13 0.17 rg 40 440 532 260 re f
+BT /F2 10 Tf 1.00 0.32 0.32 rg 1 0 0 1 56 676 Tm (Immediate \(0-7 Days\) — Critical) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 656 Tm (1. Disable vsftpd 2.3.4 \(21/tcp\) and migrate to SFTP/FTPS.) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 638 Tm (2. Disable telnetd \(23/tcp\) and enforce SSHv2 key-based authentication.) Tj ET
+BT /F2 10 Tf 1.00 0.60 0.00 rg 1 0 0 1 56 608 Tm (Short-Term \(7-30 Days\) — High) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 588 Tm (3. Redirect HTTP \(80/tcp\) to HTTPS \(443/tcp\) with HSTS enabled.) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 570 Tm (4. Bind MySQL \(3306/tcp\) to 127.0.0.1 and apply host firewall rules.) Tj ET
+BT /F2 10 Tf 1.00 0.84 0.31 rg 1 0 0 1 56 540 Tm (Medium-Term \(30-60 Days\) — Medium) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 520 Tm (5. Disable SMBv1/NetBIOS \(139/tcp\) and restrict SMBv3 \(445/tcp\).) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 502 Tm (6. Upgrade SNMPv2c \(161/udp\) to SNMPv3 with authPriv.) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 56 484 Tm (7. Disable unused TFTP \(69/udp\) daemon.) Tj ET
+BT /F1 9.5 Tf 0.00 0.90 0.46 rg 1 0 0 1 56 456 Tm (Ongoing: Suppress detailed server version banners and maintain patching.) Tj ET
+BT /F2 13 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 404 Tm (14. Conclusion) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 40 382 Tm (This internship project demonstrates an end-to-end, ethical network reconnaissance audit workflow.) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 40 366 Tm (By combining Nmap discovery with Wireshark traffic inspection and structured risk reporting,) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 40 350 Tm (organizations can rapidly identify exposed ports, retire insecure plaintext protocols, and harden) Tj ET
+BT /F1 9.5 Tf 0.90 0.92 0.95 rg 1 0 0 1 40 334 Tm (their internal attack surface prior to malicious exploitation.) Tj ET
+BT /F2 13 Tf 0.00 0.90 0.46 rg 1 0 0 1 40 294 Tm (15. References) Tj ET
+BT /F1 9.5 Tf 0.60 0.65 0.72 rg 1 0 0 1 52 272 Tm (- Nmap Official Documentation: https://nmap.org/docs.html) Tj ET
+BT /F1 9.5 Tf 0.60 0.65 0.72 rg 1 0 0 1 52 254 Tm (- Wireshark Display Filter Reference: https://www.wireshark.org/docs/) Tj ET
+BT /F1 9.5 Tf 0.60 0.65 0.72 rg 1 0 0 1 52 236 Tm (- NIST SP 800-115: Technical Guide to Information Security Testing & Assessment) Tj ET
+BT /F1 9.5 Tf 0.60 0.65 0.72 rg 1 0 0 1 52 218 Tm (- PTES \(Penetration Testing Execution Standard\): http://www.pentest-standard.org/) Tj ET
+
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000143 00000 n 
+0000000213 00000 n 
+0000000288 00000 n 
+0000000424 00000 n 
+0000001974 00000 n 
+0000002110 00000 n 
+0000005803 00000 n 
+0000005940 00000 n 
+0000009797 00000 n 
+0000009935 00000 n 
+0000013144 00000 n 
+0000013282 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+16477
+%%EOF
